@@ -30,13 +30,13 @@
     "@tsconfig/node26": "26.0.2",
     "@types/better-sqlite3": "9.6.0",
     "@vitest/coverage-v8": "5.1.2",
-    "@yboyer/config": "2.4.1",
+    "@yboyer/config": "2.4.2",
     "@yboyer/mbtiles": "file:.",
     "pmtiles": "4.5.0",
     "tinybench": "6.2.5",
     "typescript": "7.0.2",
     "vitest": "5.1.2",
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "tsdown": "0.23.8"
   }
 }
